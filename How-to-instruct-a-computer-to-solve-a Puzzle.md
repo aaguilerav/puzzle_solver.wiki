@@ -1,1 +1,0 @@
-How to instruct a computer to solve a Puzzle
